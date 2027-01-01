@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "us-options-expiry"
+version = "0.1.0"
+description = "Calculate US equity options expiry dates: weekly, monthly and quadruple witching."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "C22H12-c311" }]
+keywords = ["options", "expiry", "quadruple-witching", "finance"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Office/Business :: Financial :: Investment",
+]
+
+[project.scripts]
+us-options-expiry = "us_options_expiry.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
